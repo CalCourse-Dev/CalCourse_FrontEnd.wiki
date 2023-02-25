@@ -1,8 +1,10 @@
 # Theme, Styling & Components Library
 
 > This project uses primarily Tailwind CSS for styling, with PostCSS for compatability optimization
-
-
+>
+> - All the themes can be found in `/tailwind.config.js`
+> - All the rules can be found under `/src/styles`
+> - Some use cases can be found in `/src/components/Playground` and @ `localhost:3000/playground`
 
 ## Theme
 
@@ -10,10 +12,10 @@
 
 ```react
 const colors = {
-				accent: '#5B65C0',
-				graphite: '#212121',
-				highlight: '#FFADDE',
-				logo: '#030944',
+	accent: '#5B65C0',
+	graphite: '#212121',
+	highlight: '#FFADDE',
+	logo: '#030944',
 }
 ```
 
